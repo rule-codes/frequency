@@ -1,9 +1,0 @@
-description: "Frequency for Swift: how often something repeats, in hertz, and its angular form in radians per second, as kinds of quantity."
-topics:
-  - primitives
-  - quantity
-  - physics
-homepage: "https://rule.codes"
-readme:
-  family: E
-class: atom
