@@ -1,6 +1,5 @@
 extension Frequency {
-    /// Angular frequency: how fast a phase turns, stored in radians per second.
-    public enum Angular {}
+    @frozen public enum Angular {}
 }
 
 extension Frequency.Angular: Quantity.Kind {
@@ -8,7 +7,6 @@ extension Frequency.Angular: Quantity.Kind {
 }
 
 extension Frequency.Angular {
-    /// An amount of this kind, its scalar in radians per second.
     public typealias Value<Scalar> = Tagged<Frequency.Angular, Scalar>
 
 }
