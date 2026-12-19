@@ -16,14 +16,14 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/quantity", branch: "main"),
-        .package(url: "https://github.com/rule-codes/time", branch: "main"),
+        .package(url: "https://github.com/rule-codes/time", branch: "main", traits: ["Quantity"]),
     ],
     targets: [
         .target(
             name: "Frequency",
             dependencies: [
                 .product(name: "Quantity", package: "quantity"),
-                .product(name: "Time", package: "time"),
+                .product(name: "Time Quantity", package: "time"),
             ]
         ),
         .testTarget(
