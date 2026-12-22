@@ -1,11 +1,33 @@
 # frequency
 
-Use this package when a value is frequency: how often something repeats. Start from `Frequency`, a kind of quantity of quantity, and make an amount with `Frequency.hertz(_:)`; it is a `Frequency.Value<Scalar>`, a `Tagged<Frequency, Scalar>`.
+Use this package when a value is frequency: how often something repeats.
 
-## Laws
+Class: atom.
 
-- An amount of frequency is stored in hertz, the coherent SI unit, and is laid out exactly as its scalar.
-- Its dimension is time: -1 (exponents of the base dimensions).
-- Amounts of frequency add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- `Frequency.Angular` is angular frequency: how fast a phase turns, in radians per second, of dimension time: -1.
-- One over a duration is a frequency, and one over a frequency is a duration.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/frequency", branch: "main")`
+- `.product(name: "Frequency", package: "frequency")`
+
+## Products
+
+- `Frequency` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Frequency
+
+- `Frequency` (enum)
+- `Frequency.Angular` (enum)
+- `Frequency.Angular.Value` (typealias)
+- `Frequency.Value` (typealias)
