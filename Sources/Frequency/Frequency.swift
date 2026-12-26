@@ -1,4 +1,4 @@
-@frozen public enum Frequency {}
+public enum Frequency {}
 
 extension Frequency: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension(time: -1) }

@@ -1,5 +1,5 @@
 extension Frequency {
-    @frozen public enum Angular {}
+    public enum Angular {}
 }
 
 extension Frequency.Angular: Quantity.Kind {
