@@ -8,6 +8,6 @@ extension Tagged::Tagged where Tag == Frequency, Underlying: FloatingPoint {
 
     @inlinable
     public var angular: Frequency.Angular.Value<Underlying> {
-        Frequency.Angular.amount(underlying * 2 * Underlying.pi)
+        Frequency.Angular.amount(underlying * (Underlying.pi + Underlying.pi))
     }
 }
